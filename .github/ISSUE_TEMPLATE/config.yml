@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board (GitHub Projects)
+    url: https://github.com/dtc245200232/Bai_Tap_Ve_Nha_FoodFo/projects
+    about: Xem trạng thái các yêu cầu trên Kanban board
+  - name: Xem Traceability Matrix (Wiki)
+    url: https://github.com/dtc245200232/Bai_Tap_Ve_Nha_FoodFo/wiki/Traceability
+    about: Xem ma trận traceability NEED-FEAT-UC-SUPL
+  - name: Thảo luận quy trình RE
+    url: https://github.com/dtc245200232/Bai_Tap_Ve_Nha_FoodFo/discussions
+    about: Đặt câu hỏi hoặc thảo luận về yêu cầu dự án Food Fo
